@@ -1,13 +1,17 @@
-import {readFileSync, lstatSync, realpathSync, mkdirSync, writeFileSync} from 'node:fs'
+import {readFileSync, lstatSync, realpathSync, mkdirSync, writeFileSync, renameSync} from 'node:fs'
+import {createHash, randomUUID} from 'node:crypto'
 import {join, dirname} from 'node:path'
 import {fileURLToPath} from 'node:url'
 
 const root = dirname(fileURLToPath(import.meta.url))
 const prompts = JSON.parse(readFileSync(join(root, 'prompts.json')))
-const [project, agent = 'both', ...selection] = process.argv.slice(2)
+const args = process.argv.slice(2)
+const upgrade = args.includes('--upgrade')
+const [project, agent = 'both', ...selection] = args.filter(arg => arg !== '--upgrade')
+const previous = upgrade ? JSON.parse(readFileSync(join(root, 'v1.0.0-checksums.json'))) : {}
 const targets = {both:['.agents','.claude'], codex:['.agents'], claude:['.claude']}
 if (!project || !Object.hasOwn(targets, agent)) {
-  console.error('Usage: node install.mjs <existing-project> [both|codex|claude] [skill ...]')
+  console.error('Usage: node install.mjs <existing-project> [both|codex|claude] [skill ...] [--upgrade]')
   process.exit(2)
 }
 const dest = realpathSync(project)
@@ -30,13 +34,30 @@ for (const name of names) {
       const file = join(base,rel)
       const current = stat(file)
       if (!current) pending.push({file,bytes})
-      else if (!current.isFile() || !bytes.equals(readFileSync(file)))
-        throw Error('Conflict, review existing file ' + file)
+      else {
+        const original = current.isFile() && readFileSync(file)
+        if (original && bytes.equals(original)) continue
+        if (!original || rel !== 'SKILL.md' || !previous[name] ||
+            createHash('sha256').update(original).digest('hex') !== previous[name])
+          throw Error('Conflict, review existing file ' + file)
+        pending.push({file,bytes,original})
+      }
     }
   }
 }
-for (const {file,bytes} of pending) {
+let updated = 0
+for (const {file,bytes,original} of pending) {
   mkdirSync(dirname(file),{recursive:true})
-  writeFileSync(file,bytes,{flag:'wx'})
+  if (original) {
+    if (!lstatSync(file).isFile() || !original.equals(readFileSync(file)))
+      throw Error('File changed during upgrade ' + file)
+    const temp = file + '.' + randomUUID() + '.tmp'
+    writeFileSync(temp,bytes,{flag:'wx'})
+    renameSync(temp,file)
+    updated++
+  } else {
+    writeFileSync(file,bytes,{flag:'wx'})
+  }
 }
-console.log(names.length,'skills checked for',agent,'in',dest,'—',pending.length,'files added')
+console.log(names.length,'skills checked for',agent,'in',dest,'—',
+  pending.length - updated,'files added,',updated,'updated')

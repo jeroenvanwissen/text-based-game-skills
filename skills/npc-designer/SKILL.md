@@ -9,6 +9,12 @@ Create persistent NPCs with distinct voices, daily routines, faction loyalties, 
 
 Use the project's existing terminology, data formats and rules. Read the relevant fixtures or design notes first. If details are missing, label the smallest assumptions needed to proceed. Keep example constants out of the project unless requested.
 
+## Responsibility boundaries
+
+Own character motives, habits, schedules, relationships and the scope of remembered facts.
+
+Use brief lines to demonstrate voice. Preserve established conversation paths, historical facts and reward conditions.
+
 ## Method
 
 1. Give the NPC a job, immediate want, private fear, refusal boundary and a small verbal habit. Define where they are during each time window and how a player finds them after hours.

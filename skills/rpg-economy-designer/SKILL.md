@@ -9,6 +9,12 @@ Model or rebalance RPG currency sources, sinks, NPC shop prices, player trading,
 
 Use the project's existing terminology, data formats and rules. Read the relevant fixtures or design notes first. If details are missing, label the smallest assumptions needed to proceed. Keep example constants out of the project unless requested.
 
+## Responsibility boundaries
+
+Own prices, currency flows, reward values and economic projections.
+
+Keep eligibility, story consequences and combat resolution fixed. Label any scenario that varies those inputs.
+
 ## Method
 
 1. Set the unit, rounding rule, time horizon and target time to first useful purchase. Inventory every mint, burn and transfer. Include starter grants, repairs, resale, fees, offline gains and abandoned balances.

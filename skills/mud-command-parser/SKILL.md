@@ -9,6 +9,12 @@ Implement or refine a text adventure command parser, verb aliases, noun resoluti
 
 Use the project's existing terminology, data formats and rules. Read the relevant fixtures or design notes first. If details are missing, label the smallest assumptions needed to proceed. Keep example constants out of the project unless requested.
 
+## Responsibility boundaries
+
+Own input grammar, visible candidate resolution and clarification up to a typed intent.
+
+Leave mutation, charging and permission enforcement to execution. Surface missing verbs explicitly.
+
 ## Method
 
 1. Collect real transcripts and the existing verb registry. Define verb signatures such as GIVE item TO recipient. Match complete aliases before prefixes. Preserve quoted phrases and the case of speech. Parse speech as opaque data. Never execute input as code.

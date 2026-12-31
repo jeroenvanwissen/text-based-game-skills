@@ -9,6 +9,12 @@ Build or audit MUD area maps, room graphs, exits, secret passages, traversal gat
 
 Use the project's existing terminology, data formats and rules. Read the relevant fixtures or design notes first. If details are missing, label the smallest assumptions needed to proceed. Keep example constants out of the project unless requested.
 
+## Responsibility boundaries
+
+Own spatial layout, landmarks, routes, gates, discoverability and safe returns.
+
+Preserve established history, plot outcomes and item costs. Flag a route that would bypass a required decision.
+
 ## Method
 
 1. Fix the starting location, destination and intended discovery. Give each room a stable ID, purpose, landmark, interactable nouns and ordered exits. Mark each edge with direction, destination, condition and reverse route or explicit one-way reason.

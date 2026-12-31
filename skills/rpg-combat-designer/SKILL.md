@@ -9,6 +9,12 @@ Design and balance turn-based or tick-based RPG combat, equipment, abilities, en
 
 Use the project's existing terminology, data formats and rules. Read the relevant fixtures or design notes first. If details are missing, label the smallest assumptions needed to proceed. Keep example constants out of the project unless requested.
 
+## Responsibility boundaries
+
+Own encounter timing, damage, ability costs, status resolution and escape rules.
+
+Preserve item prices, narrative outcomes and storage conventions. Identify balance changes that would affect progression.
+
 ## Method
 
 1. Name intended encounter length, danger, escape cost and at least two viable decisions. Specify initiative, action lock, target validation, interrupts, damage, death, rewards and duration expiry in order.

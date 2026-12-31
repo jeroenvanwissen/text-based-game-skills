@@ -1,0 +1,14 @@
+{
+  "mud-architect": "869055dce41822f2bf8abe2f47779f114356f59c6c25a36f399393bddbfe627a",
+  "mud-world-builder": "4960c58293a66f3abe0858125e628eafdb1e8186342f349b97fd97b420ed6399",
+  "mud-command-parser": "1867200c2bfed74212747f235a931da298e02a21c78ef5293cb847771ee097db",
+  "bbs-door-game-designer": "502584b3471a678e4b2199ca8a0a2d075ad1703980c3a40108037611915e3fbc",
+  "text-game-writer": "6a56c3945e5e6be68cd58e0bfca2d00176df739854101e8e011472d695b7bae3",
+  "npc-designer": "d76184c9e268c5b0c9ace837eab517cef9d752f5ffb42df2669359c882649794",
+  "quest-designer": "7585c7f8c512a58ba26c1195e33f188d353e12f6c7d87deea49f954c4dcf971f",
+  "rpg-economy-designer": "9976465892c5ff733502658cdef776be35fb43563eebcda0163c6a7fb54297da",
+  "rpg-combat-designer": "2233418fec24f9a765de79824ec989eb459b587c098a5b4119c6e5e558099e1c",
+  "terminal-ux-designer": "c42fd1fc71207ad0b7d8d712a43b8ab7e4e6078548d997af6a15df740af56060",
+  "game-event-designer": "02f193eb34f0ffa16ddb0a6a5b7d886440cff260ccf89ade9c155636a3355ad8",
+  "game-playtester": "2d606a789c8eb2978af3f06d8ab027a073eb87479dbb5366ecc323ded44ee663"
+}

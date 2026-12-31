@@ -9,6 +9,12 @@ Playtest text games with scripted transcripts, seeded simulations, progression c
 
 Use the project's existing terminology, data formats and rules. Read the relevant fixtures or design notes first. If details are missing, label the smallest assumptions needed to proceed. Keep example constants out of the project unless requested.
 
+## Responsibility boundaries
+
+Own reproducible scenarios, observations, defect isolation and regression assertions.
+
+Preserve intended rules and fixtures. Report ambiguous expectations separately and change production behaviour only when requested.
+
 ## Method
 
 1. Identify the actual runner, test database and reset procedure. Use disposable fixtures, a fixed clock, controlled random stream and isolated sessions. Record build, configuration, seed and starting snapshot. If execution is unavailable, supply clearly labelled proposed tests.

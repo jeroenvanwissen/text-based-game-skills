@@ -9,6 +9,12 @@ Design keyboard-driven ANSI or plain terminal screens, BBS menus, 80x25 layouts,
 
 Use the project's existing terminology, data formats and rules. Read the relevant fixtures or design notes first. If details are missing, label the smallest assumptions needed to proceed. Keep example constants out of the project unless requested.
 
+## Responsibility boundaries
+
+Own screen layout, focus, accessible interaction, input modes and resizing.
+
+Keep command meanings, prices and story facts intact. Flag copy that cannot fit without losing meaning.
+
 ## Method
 
 1. Establish terminal sizes, encoding, colour depth, cursor control and raw-key versus line mode. Default to an 80×25 screen and a narrow plain transcript if unspecified. Reserve input and status rows first.

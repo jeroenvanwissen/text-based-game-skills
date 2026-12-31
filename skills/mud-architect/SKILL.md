@@ -9,6 +9,12 @@ Design or review a persistent multiplayer MUD server, session lifecycle, tick sc
 
 Use the project's existing terminology, data formats and rules. Read the relevant fixtures or design notes first. If details are missing, label the smallest assumptions needed to proceed. Keep example constants out of the project unless requested.
 
+## Responsibility boundaries
+
+Own command ordering, authority, durable state and recovery across sessions.
+
+Treat game rules, reward values and player-facing wording as inputs. Report where a rule lacks a safe commit point.
+
 ## Method
 
 1. Trace one command from connection to durable state to observer output. Identify who owns each mutable entity and which operations cross owners. Keep connection IDs separate from characters, accounts and durable world IDs.

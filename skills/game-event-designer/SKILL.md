@@ -9,6 +9,12 @@ Create random encounters, weighted event tables, scheduled world changes, cooldo
 
 Use the project's existing terminology, data formats and rules. Read the relevant fixtures or design notes first. If details are missing, label the smallest assumptions needed to proceed. Keep example constants out of the project unless requested.
 
+## Responsibility boundaries
+
+Own trigger eligibility, random selection, expiry and restoration of temporary world changes.
+
+Use established consequences and reward values. Flag any permanent change outside the event brief.
+
 ## Method
 
 1. Choose trigger, clock, audience and scope. Define eligibility from authoritative state, including cooldowns and mutually exclusive events. Distinguish a chance per action from a rate per unit time.

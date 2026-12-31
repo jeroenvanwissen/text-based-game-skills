@@ -9,6 +9,12 @@ Write or edit concise second-person room prose, look responses, sensory clues, a
 
 Use the project's existing terminology, data formats and rules. Read the relevant fixtures or design notes first. If details are missing, label the smallest assumptions needed to proceed. Keep example constants out of the project unless requested.
 
+## Responsibility boundaries
+
+Own room descriptions, sensory clues, action feedback and concise revisit text.
+
+Use existing facts, verbs and visibility rules. Leave campaign outcomes, conversation branches and state transitions unchanged.
+
 ## Method
 
 1. Read the room record, available verbs, visibility flags and intended tone. Make a private list of facts available to this player. Separate observed details from deductions and hidden facts.

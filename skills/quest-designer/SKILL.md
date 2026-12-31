@@ -9,6 +9,12 @@ Design branching quests, prerequisites, objective tracking, alternate endings, f
 
 Use the project's existing terminology, data formats and rules. Read the relevant fixtures or design notes first. If details are missing, label the smallest assumptions needed to proceed. Keep example constants out of the project unless requested.
 
+## Responsibility boundaries
+
+Own objective states, eligibility, completion, recovery, journal hints and reward delivery.
+
+Use the supplied story outcomes and reward amounts. Flag missing choices or contradictions before revising them.
+
 ## Method
 
 1. Start with a player-facing promise and the choice that changes the outcome. Define owner scope per fact, separating personal progress, party credit and public changes. List required items and where they come from.

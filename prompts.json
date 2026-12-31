@@ -10,5 +10,9 @@
   "rpg-combat-designer": "Make a dock crab that rewards guarding on its heavy strike.",
   "terminal-ux-designer": "Fit a voyage list and live chat into an 80×25 door.",
   "game-event-designer": "Design a storm that diverts harbour traffic without trapping players.",
-  "game-playtester": "Test the last flare pickup under disconnect and replay."
+  "game-playtester": "Test the last flare pickup under disconnect and replay.",
+  "game-narrative-designer": "Build a harbour campaign where lighting the beacon can save a fleet and expose a refuge.",
+  "interactive-fiction-designer": "Rejoin two routes at the tower when only one sailor has read the keeper’s ledger.",
+  "game-lore-designer": "Explain why the harbour records call a deliberate blackout an accident.",
+  "dialogue-designer": "Write Nel’s answer about the shutter for a stranger and for someone carrying evidence."
 }

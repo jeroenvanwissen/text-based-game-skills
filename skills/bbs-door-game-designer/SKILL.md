@@ -9,6 +9,12 @@ Design classic BBS door games with short sessions, daily turns, asynchronous pla
 
 Use the project's existing terminology, data formats and rules. Read the relevant fixtures or design notes first. If details are missing, label the smallest assumptions needed to proceed. Keep example constants out of the project unless requested.
 
+## Responsibility boundaries
+
+Own the session loop, action budget, rollover policy and asynchronous rivalry.
+
+Preserve established prices, combat formulas and transport contracts. Record the assumptions used for timing.
+
 ## Method
 
 1. Set a target session length and budget. Divide available seconds by typical decision time, reserving room for news and exit. Give the first login a useful choice and returning players a short digest of changes since their last visit.
