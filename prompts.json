@@ -1,0 +1,14 @@
+{
+  "mud-architect": "Two sailors take the last flare simultaneously. Who gets it?",
+  "mud-world-builder": "Build a tidal signal tower with a shortcut and no stranded players.",
+  "mud-command-parser": "Support GIVE and two similarly named keys.",
+  "bbs-door-game-designer": "Design a five-minute harbour dispatch door with six daily voyages.",
+  "text-game-writer": "Write a two-line clue for a hidden ladder in the rope shed.",
+  "npc-designer": "Create Nel, a keeper who remembers sailors who returned borrowed oil.",
+  "quest-designer": "Let a sailor light the public beacon or keep a private signal.",
+  "rpg-economy-designer": "Can 100 sailors afford a 30-coin compass in three days?",
+  "rpg-combat-designer": "Make a dock crab that rewards guarding on its heavy strike.",
+  "terminal-ux-designer": "Fit a voyage list and live chat into an 80×25 door.",
+  "game-event-designer": "Design a storm that diverts harbour traffic without trapping players.",
+  "game-playtester": "Test the last flare pickup under disconnect and replay."
+}

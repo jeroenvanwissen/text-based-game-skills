@@ -1,0 +1,7 @@
+{
+  "name": "text-based-game-skills",
+  "version": "1.0.0",
+  "private": true,
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test test.mjs" }
+}
